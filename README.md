@@ -1,16 +1,16 @@
-## Hi there 👋
+# Khan | Web Developer
 
-<!--
-**Rad1xx1/Rad1xx1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build interactive web apps and design websites for local businesses in Kazakhstan.
 
-Here are some ideas to get you started:
+[Live portfolio](https://han-portfolio.clrp.workers.dev)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project · CodeLearn
+
+CodeLearn helps beginners practice **Python, JavaScript, HTML and CSS** in short, interactive lessons. Learners solve exercises in the browser, get feedback and see their progress as they work through a course.
+
+## Selected work
+
+| Repository | What's inside |
+| --- | --- |
+| [Main Portfolio](https://github.com/Rad1xx1/Main-Portfolio) | Website concepts for clinics, cafés and local businesses |
+| [Frontend experiments](https://github.com/Rad1xx1/myportfolio) | Redesigns, interface prototypes and small frontend projects |
